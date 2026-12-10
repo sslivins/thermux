@@ -449,4 +449,12 @@ See [GitHub Releases](https://github.com/sslivins/thermux/releases) for changelo
 
 ## License
 
-MIT License - See [LICENSE](LICENSE) for details.
+Copyright (c) 2026 Stefan Slivinski.
+
+This project is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). This covers the firmware as well as the hardware and enclosure design files in this repository. You may use, modify and share it for personal, hobby, research, educational and other non-commercial purposes. Commercial use, including selling it or selling products or services built on it, is not permitted without a separate commercial license; contact [@sslivins](https://github.com/sslivins).
+
+Third-party components keep their own licenses:
+
+- [ESP-IDF](https://github.com/espressif/esp-idf) and Espressif components (`esp-modbus`, `onewire_bus`, `ds18b20`, `mdns`): Apache-2.0.
+- [bacnet-stack](https://github.com/bacnet-stack/bacnet-stack) (submodule): GPL-2.0-or-later WITH GCC-exception-2.0, plus MIT/Apache-2.0 for some files. The linking exception means using it does not change the license of this project, but changes to bacnet-stack itself remain under its own license.
+- [Unity](https://github.com/ThrowTheSwitch/Unity) (vendored in `test/unity`): MIT.
